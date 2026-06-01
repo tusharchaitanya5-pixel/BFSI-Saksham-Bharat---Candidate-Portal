@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BFSI Saksham Bharat – Candidate Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-row">
+    <div class="emblem">
+      <!-- Indian Ashoka-inspired icon -->
+      <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="21" cy="21" r="18" stroke="#0a1628" stroke-width="1.5" fill="#0a1628"/>
+        <circle cx="21" cy="21" r="8" stroke="#0a1628" stroke-width="1.2" fill="none"/>
+        <circle cx="21" cy="21" r="2.5" fill="#0a1628"/>
+        <!-- spokes -->
+        <line x1="21" y1="13" x2="21" y2="7"  stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="21" y1="29" x2="21" y2="35" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="13" y1="21" x2="7"  y2="21" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="29" y1="21" x2="35" y2="21" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="15.3" y1="15.3" x2="10.8" y2="10.8" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="26.7" y1="26.7" x2="31.2" y2="31.2" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="26.7" y1="15.3" x2="31.2" y2="10.8" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="15.3" y1="26.7" x2="10.8" y2="31.2" stroke="#0a1628" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- outer ring -->
+        <circle cx="21" cy="21" r="18" stroke="#0a1628" stroke-width="1"/>
+        <circle cx="21" cy="7"  r="1.3" fill="#0a1628"/>
+        <circle cx="21" cy="35" r="1.3" fill="#0a1628"/>
+        <circle cx="7"  cy="21" r="1.3" fill="#0a1628"/>
+        <circle cx="35" cy="21" r="1.3" fill="#0a1628"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <div class="brand-main">BFSI Saksham Bharat</div>
+      <div class="brand-sub">Union Bank of India · Candidate Portal</div>
+    </div>
+  </div>
+  <div class="header-tagline">Empowering India's Financial Future &nbsp;·&nbsp; UBI Skill Development Program</div>
+</header>
+
+<main>
+  <div class="card">
+    <div class="card-heading">Find Your Details</div>
+    <p class="card-desc">Enter your registered 10-digit mobile number to retrieve your name, batch number and roll number.</p>
+
+    <div class="input-group">
+      <label class="input-label" for="mobile-input">Mobile Number</label>
+      <div class="input-wrap">
+        <span class="input-prefix">+91</span>
+        <input
+          id="mobile-input"
+          type="tel"
+          inputmode="numeric"
+          maxlength="10"
+          placeholder="XXXXXXXXXX"
+          autocomplete="off"
+          autofocus
+        />
+      </div>
+    </div>
+
+    <button class="btn" id="search-btn" onclick="search()">Search My Record</button>
+
+    <div id="result"></div>
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 BFSI Saksham Bharat &nbsp;|&nbsp; Union Bank of India Skill Development Initiative &nbsp;|&nbsp; All rights reserved
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
